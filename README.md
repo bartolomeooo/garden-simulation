@@ -23,6 +23,17 @@ The simulation provides the following functionalities:
 
 - **Statistics Tracking**: The simulation keeps track of various statistics, such as the number of flowers and the number of insects or weeds. The statistics are saved to a file for analysis and monitoring.
 
+## Running from the terminal
+
+You need JDK 14 or newer. Run the commands from the root of the repository, because icons, sounds and the statistics file are loaded using relative paths:
+
+```bash
+javac -d out src/*.java
+java -cp out GardenSimulation
+```
+
+Statistics are saved to `statistics/garden_simulation.txt`.
+
 ## Usage
 
 To run the Flower Garden Simulation, follow these steps:
