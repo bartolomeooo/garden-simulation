@@ -216,6 +216,7 @@ public class SettingsPanel extends JPanel implements ActionListener {
         double weedsSpread = Double.parseDouble(((JTextField) probabilityOfWeedsSpread.getComponent()).getText());
 
         // Initialization
+        Statistics.reset();
         simulationPanel.setGarden(new Garden(size, insects/100.0, weeds/100.0, weedsSpread/100.0));
         simulationPanel.getGarden().initialize(redRatioNumber, yellowRatioNumber, blueRatioNumber, emptyRatioNumber);
         System.out.println("==================================NEW GARDEN====================================");

@@ -25,6 +25,23 @@ public class Statistics {
     // Current Generation
     private static int tick = 1;
 
+    // Reset all the statistics, so that a new simulation doesn't inherit values from the previous one
+    public static void reset() {
+        initialNumberOfRedFlowers = 0;
+        initialNumberOfYellowFlowers = 0;
+        initialNumberOfBlueFlowers = 0;
+
+        numberOfDeadRedFlowers = 0;
+        numberOfDeadYellowFlowers = 0;
+        numberOfDeadBlueFlowers = 0;
+
+        gardenerPositionX = 0;
+        gardenerPositionY = 0;
+
+        tick = 1;
+        resetValues();
+    }
+
     // Set the initial number of flowers
     public static void setInitialStatistics(Flower flower) {
         if(flower instanceof RedFlower) initialNumberOfRedFlowers++;
