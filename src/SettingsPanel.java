@@ -144,7 +144,8 @@ public class SettingsPanel extends JPanel implements ActionListener {
 
     @Override
     public void actionPerformed(ActionEvent e) {
-        if(running) {
+        // Only the timer advances the simulation, button clicks must not add extra generations
+        if(running && e.getSource() == timer) {
             // Garden update
             simulationPanel.getGarden().update();
 
